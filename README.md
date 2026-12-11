@@ -6,7 +6,7 @@ I'm a final-year Environmental Health Sciences student at the University of Ibad
 
 ## 📊 Featured project
 
-**[HSE Safety Dashboard (Power BI)](https://github.com/BigMannie-hub/hse-safety-dashboard)**: a one-page dashboard that turns routine Health, Safety & Environment records into trends managers can act on: which unsafe behaviours keep coming back, when observations cluster, where high-risk permit work is concentrated, and which departments under-report. I built the first version during my SIWES internship in the HSE unit of an oil and gas organisation in Lagos. The repo uses synthetic data and documents the data-quality problems I found and fixed.
+**[HSE Safety Dashboard (Power BI)](https://github.com/emmanuel-obeto/hse-safety-dashboard)**: a one-page dashboard that turns routine Health, Safety & Environment records into trends managers can act on: which unsafe behaviours keep coming back, when observations cluster, where high-risk permit work is concentrated, and which departments under-report. I built the first version during my SIWES internship in the HSE unit of an oil and gas organisation in Lagos. The repo uses synthetic data and documents the data-quality problems I found and fixed.
 
 ## 🔬 What I'm working on
 
